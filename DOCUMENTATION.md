@@ -10,7 +10,6 @@ Scrapes the data in the provided element.
 For the format of the selector, please refer to the [Selectors section of the Cheerio library](https://github.com/cheeriojs/cheerio#-selector-context-root-)
 
 #### Params
-
 - **Cheerio|String** `$`: The input element or the HTML as a string.
 - **Object** `opts`: An object containing the scraping information.
   If you want to scrape a list, you have to use the `listItem` selector:
